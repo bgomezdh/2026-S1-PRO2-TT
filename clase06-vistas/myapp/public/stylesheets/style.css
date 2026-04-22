@@ -1,0 +1,20 @@
+body {
+  padding: 50px;
+  font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
+}
+
+a {
+  color: #00B7FF;
+}
+
+header{
+  background-color: blueviolet;
+  height: 200px;
+  
+}
+
+footer{
+  background-color: rgb(173, 124, 219);
+  height: 200px;
+  
+}
